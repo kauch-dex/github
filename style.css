@@ -1,0 +1,49 @@
+h1{
+    background-color: rgb(178, 205, 254);
+    border-radius: 150px;
+    text-align: center;
+    border: solid red;
+}
+h2{
+    background-color: yellow;
+    text-align: center;
+}
+h3{
+    color: green;
+}
+.animal{
+    background-color: green;
+    color: white;
+}
+.red{
+    color: white;
+    background-color: red;
+}
+.info{
+    background-color: black;
+    color: white;
+}
+.fakt{
+    background-color: blue;
+    color: white;
+}
+i{
+    color: red;
+}
+button{
+padding: 10px 120px 10px 120px;
+color: white;
+background-color: cornflowerblue;
+font-size: 30px;
+border: 1px solid black;
+}
+.red, .fakt{
+    padding: 10px 25px;
+}
+.info, .animal{
+    padding: 10px 50px;
+}
+table{
+    border-collapse: collapse;
+    border: none;
+}
